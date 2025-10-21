@@ -1,0 +1,2 @@
+- [x] Add root route '/' to app.py to serve index.html
+- [x] Run the Flask server to test the fix
